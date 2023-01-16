@@ -64,5 +64,7 @@ It will look like this:
 
 <img width="919" alt="Bildschirm­foto 2022-11-18 um 15 41 30" src="https://user-images.githubusercontent.com/48446789/202730469-fe6cf117-2ffd-4029-a5a2-1de72a3a5f33.png">
 
-1. In the _available course_ configuration, check all courses the plugin should be active in
-
+1. In the _available course_ configuration, check all courses the plugin should be active for
+2. In the _matching prefix_ setting, enter a regular expression that decides what part of an activity's name should count as the common prefix which the plugin will consider for deciding if another activity should also be marked complete (sharing the same prefix)
+3. In the _matched label strings_ setting (optional, for very specific use cases), you get an option to additionally declare static texts. Activities whose names exactly match one of the strings in this list will be marked as completed once all other activities in that section are completed. This is helpful e.g. in the case where you define a label to skip a section if the user already knows the materials, which will be marked as complete once the user completed the materials automatically - that way, their completion status will update to 100% for the section, without having to click the label.
+4. In the _matched module types_ setting, you can define what kind of activities may be automatically marked as completed within the same section. E.g., if you have a book and a video sharing the same prefix according to setting 2), and declare both types in setting 4), clicking either the book or the video will auto-complete the other activity.
