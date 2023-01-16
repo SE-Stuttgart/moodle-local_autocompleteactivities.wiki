@@ -1,7 +1,7 @@
 # KIB3 Moodle Plugin Autocompleteactivities
 
-This plugin allows to provide activities and resources of types URL, file or book as alternative resources.
-If one of the alternatives is marked complete, the plugin automatically marks the remaining alternatives as complete too.
+This plugin allows to define alternative formats for a single resource in a section, e.g. a book, video or pdf file containing the same material, and automatically marking all of them as completed once any of the options were completed. 
+You can select to which activity types this applies, and also how resources are considered to be alternatives.
 
 Here is an example section that shows what happens when the book _Testtopic (to autocomplete)_ is clicked without this plugin:
 
