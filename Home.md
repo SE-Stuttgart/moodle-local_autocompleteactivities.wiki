@@ -64,4 +64,5 @@ It will look like this:
 
 <img width="919" alt="Bildschirm­foto 2022-11-18 um 15 41 30" src="https://user-images.githubusercontent.com/48446789/202730469-fe6cf117-2ffd-4029-a5a2-1de72a3a5f33.png">
 
+1. In the _available course_ configuration, check all courses the plugin should be active in
 
