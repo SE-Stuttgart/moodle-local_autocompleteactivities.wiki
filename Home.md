@@ -16,9 +16,9 @@ Hint: Might need a page reload to display all _completed_ badges.
 
 It considers those activites and resources as alternatives that are within the same section and have identical names up to an opening bracket. Thus, material could be offered as
 
-example topic (book variant)
-example topic (link to a video variant)
-example topic (as a PDF file)
+* example topic (book variant)
+* example topic (link to a video variant)
+* example topic (as a PDF file)
 The plugin then considers them alternatives, and if one is completed, it automatically marks the others as completed too.
 
 In addition, it is posible to introduce a label that contains the text "kann ich schon". In this case learners can indicate that they don't need to go through any of the alternatives. If such a label is present, it is automatically marked complete if one of the alternatives is completed (assuming that in this case there is also no need to go through the alternatives any more). The automatic marking does not work the other way: if only the label is marked as complete, the alternatives keep their completion status.
